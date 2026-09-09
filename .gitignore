@@ -1,6 +1,9 @@
 __pycache__/
-*.csv
-*.txt
-*.pptx
-*.docx
-*.xlsx
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.tmp
+*.temp

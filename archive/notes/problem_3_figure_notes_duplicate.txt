@@ -1,0 +1,5 @@
+1、Series1政策代表：增P，平T，平e，增I
+2、Series2政策代表：增P，减T，增e，减I
+3、Series3政策代表：增P，减T，增e,减I
+4、Series4政策代表：增P，平T，增e，平I
+5、Series5政策代表：增P，减T，增e，平I
